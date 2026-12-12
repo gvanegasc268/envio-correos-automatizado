@@ -1,0 +1,10 @@
+Hola, {{ nombre }}:
+
+Tu cupo en {{ evento }} está confirmado.
+
+Fecha:  {{ fecha }}
+Lugar:  {{ lugar }}
+Código: {{ codigo }}
+
+Presenta el código QR adjunto en el ingreso.
+El código es personal e intransferible. Si no puedes asistir, responde este correo para liberar tu cupo.

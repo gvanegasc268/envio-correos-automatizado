@@ -1,0 +1,8 @@
+﻿nombre,correo,telefono,ciudad,codigo,archivo_qr
+Laura Gómez,laura.gomez@example.com,3000000001,Bogotá,EVT-8QZVA-9DYEE,qr/EVT-8QZVA-9DYEE.png
+Andrés Ríos,andres.rios@example.com,3000000002,Medellín,EVT-NZG86-GW3VY,qr/EVT-NZG86-GW3VY.png
+Camila Torres,camila.torres@example.com,3000000003,Cali,EVT-4KSYE-YVPGC,qr/EVT-4KSYE-YVPGC.png
+Julián Pérez,julian.perez@example.com,3000000004,Manizales,EVT-XEP01-K78C7,qr/EVT-XEP01-K78C7.png
+Valentina Ruiz,valentina.ruiz@example.com,3000000005,Pereira,EVT-F2EE1-PDKTW,qr/EVT-F2EE1-PDKTW.png
+Santiago Mora,santiago.mora@example.com,3000000006,Bucaramanga,EVT-A4V5R-Z57SR,qr/EVT-A4V5R-Z57SR.png
+Mateo Vargas,mateo.vargas@example,3000000007,Ibagué,,
