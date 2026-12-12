@@ -64,12 +64,14 @@ Resumen: omitido: 6 · rechazado: 1
 
 `salida/informe_envios.csv`:
 
-| fecha_hora | fila | correo | estado | intentos | detalle |
-|---|---|---|---|---|---|
-| 2026-12-11T20:23:21-05:00 | 8 | mateo.vargas@example | rechazado | 0 | Correo con formato inválido. |
-| 2026-12-11T20:23:21-05:00 | 2 | laura.gomez@example.com | enviado | 1 | |
-| 2026-12-11T20:23:21-05:00 | 3 | andres.rios@example.com | enviado | 1 | |
-| … | | | | | |
+| fila | correo | estado | intentos | detalle |
+|---|---|---|---|---|
+| 8 | mateo.vargas@example | rechazado | 0 | Correo con formato inválido. |
+| 2 | laura.gomez@example.com | enviado | 1 | |
+| 3 | andres.rios@example.com | enviado | 1 | |
+| … | | | | |
+
+Cada fila guarda además la fecha y hora del intento.
 
 El código de salida es `0` si todo salió, `1` si hubo fallidos y `2` si la corrida no pudo empezar (configuración, lista o plantilla). Así se puede programar en un cron o en un orquestador y alertar sobre el resultado.
 
